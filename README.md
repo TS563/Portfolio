@@ -1,16 +1,114 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+```markdown
+# 3D Portfolio Website
 
-Currently, two official plugins are available:
+A modern interactive portfolio website built with **React** and **Spline 3D**.  
+This project showcases experience, skills, projects, and achievements with a fully interactive 3D interface.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🚀 Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Interactive 3D Environment:** Built entirely in Spline, embedded in React.
+- **Hover Animations:** Objects respond to hover with scale/animation effects.
+- **Clickable Objects:** Click on buildings to open detailed popups (experience, skills, projects).
+- **Responsive Design:** Works on both desktop and mobile screens.
+- **Popup Integration:** React-controlled popups display information dynamically.
+- **Clean UI:** Smooth animations and professional layout.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠 Technologies Used
+
+- **Frontend:** React, JavaScript, Tailwind CSS (optional)
+- **3D Design & Interaction:** Spline
+- **Animations:** Framer Motion (for popup transitions)
+- **Version Control:** Git & GitHub
+
+---
+
+## 📂 Project Structure
+
+```
+
+RESUME_3-D Website/
+├── public/                 # Static assets
+├── src/
+│   ├── components/
+│   │   ├── SplineScene.jsx  # Main 3D scene integration
+│   │   └── Popup.jsx        # React popup component
+│   ├── ResumeData.js        # Data for buildings (experience, skills, projects)
+│   └── App.jsx              # App entry point
+├── package.json
+├── vite.config.js
+└── README.md
+
+````
+
+---
+
+## 💻 Installation
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/TS563/Portfolio.git
+cd Portfolio
+````
+
+2. Install dependencies:
+
+```bash
+npm install
+```
+
+3. Run the project locally:
+
+```bash
+npm run dev
+```
+
+4. Open your browser at `http://localhost:5173` (Vite default port) to view the portfolio.
+
+---
+
+## 🌐 Deployment
+
+You can deploy this project on:
+
+* **GitHub Pages**
+* **Netlify**
+* **Vercel**
+* Or any static hosting service that supports React/Vite.
+
+---
+
+## 🔧 Customization
+
+* Update `ResumeData.js` to add or remove buildings, skills, or projects.
+* Customize hover and click interactions in Spline.
+* Modify popup styles in `Popup.jsx` to match your design preference.
+
+---
+
+## 📜 License
+
+This project is **open source** and available under the [MIT License](LICENSE).
+
+---
+
+## 👤 Author
+
+**Tanish Sharma**
+
+* Email: [tanish.ksharma424@gmail.com](mailto:tanish.ksharma424@gmail.com)
+* GitHub: [TS563](https://github.com/TS563)
+
+---
+
+**Enjoy exploring the 3D interactive portfolio! 🚀**
+
+```  
+
+Do you want me to do that?
+```

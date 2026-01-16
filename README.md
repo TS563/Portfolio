@@ -109,6 +109,3 @@ This project is **open source** and available under the [MIT License](LICENSE).
 **Enjoy exploring the 3D interactive portfolio! 🚀**
 
 ```  
-
-Do you want me to do that?
-```
